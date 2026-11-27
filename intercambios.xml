@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<intercambios_fime>
+    
+    <!-- Programa de Intercambio Nacional -->
+    <programa>
+        <id_convenio>FIME-NAC-001</id_convenio>
+        <facultad_origen>Facultad de Ingeniería Mecánica y Eléctrica (FIME)</facultad_origen>
+        <tipo_movilidad>Nacional</tipo_movilidad>
+        <universidad_destino>Instituto Politécnico Nacional (IPN)</universidad_destino>
+        <pais>México</pais>
+        <ciudad>Ciudad de México</ciudad>
+        <carrera_compatible>Ingeniería Mecatrónica</carrera_compatible>
+        <duracion_meses>6</duracion_meses>
+        <promedio_minimo>85</promedio_minimo>
+    </programa>
+
+    <!-- Programa de Intercambio Internacional -->
+    <programa>
+        <id_convenio>FIME-INT-002</id_convenio>
+        <facultad_origen>Facultad de Ingeniería Mecánica y Eléctrica (FIME)</facultad_origen>
+        <tipo_movilidad>Internacional</tipo_movilidad>
+        <universidad_destino>Universidad Politécnica de Madrid (UPM)</universidad_destino>
+        <pais>España</pais>
+        <ciudad>Madrid</ciudad>
+        <carrera_compatible>Ingeniería en Tecnologías de Software</carrera_compatible>
+        <duracion_meses>12</duracion_meses>
+        <promedio_minimo>85</promedio_minimo>
+    </programa>
+
+</intercambios_fime>
