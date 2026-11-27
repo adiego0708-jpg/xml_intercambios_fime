@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intercambios Académicos FIME</title>
+    
+    <!-- Ícono para la pestaña del navegador -->
+    <link rel="icon" href="icono.png" type="image/png">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <!-- Botón flotante para regresar al PIA principal -->
+        <a href="https://dvdatogro-123.github.io/PIA_PROGWEB_EQ1/" class="btn btn-volver-flotante">⬅️ Volver</a>
+        
+        <img src="estudiantes.jpg" alt="Estudiantes universitarios con mochilas" class="imagen-header">
+        
+        <h1>Intercambios Académicos FIME</h1>
+        <p>Oportunidades de movilidad académica para complementar tu formación en ingeniería.</p>
+        <nav>
+            <ul>
+                <li><a href="#nacional">🇲🇽 Intercambio Nacional</a></li>
+                <li><a href="#internacional">🇪🇸 Intercambio Internacional</a></li>
+                <li><a href="#codigo-xml">📄 Ver Archivo XML</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ========================================== -->
+        <!-- UNIVERSIDAD NACIONAL                       -->
+        <!-- ========================================== -->
+        <section id="nacional" class="fondo-blanco">
+            <div class="contenedor-central">
+                <h2>Instituto Politécnico Nacional (IPN)</h2>
+                <p>Realiza tu movilidad nacional en una de las instituciones de ingeniería más prestigiosas de México, ideal para complementar tu plan de estudios en Mecatrónica.</p>
+                <a href="https://www.ipn.mx/" target="_blank" class="btn">Sitio Oficial del IPN ↗️</a>
+                
+                <details class="info-extra">
+                    <summary>Datos Técnicos del Intercambio</summary>
+                    <div class="contenido-desplegable">
+                        <p><strong>Tipo de movilidad:</strong> Nacional<br>
+                        <strong>País:</strong> México<br>
+                        <strong>Ciudad:</strong> Ciudad de México<br>
+                        <strong>Carrera compatible:</strong> Ingeniería Mecatrónica<br>
+                        <strong>Duración:</strong> 6 meses<br>
+                        <strong>Promedio mínimo requerido:</strong> 85</p>
+                    </div>
+                </details>
+
+                <img src="IPN.jpg" alt="Ciudad de México" class="img-empresa">
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- UNIVERSIDAD INTERNACIONAL                  -->
+        <!-- ========================================== -->
+        <section id="internacional" class="fondo-azul-oscuro">
+            <div class="contenedor-central">
+                <h2>Universidad Politécnica de Madrid (UPM)</h2>
+                <p>Cruza fronteras y experimenta un entorno académico globalizado. Un destino excelente para estudiantes enfocados en el desarrollo de software y tecnologías de la información.</p>
+                <a href="https://www.upm.es/" target="_blank" class="btn">Sitio Oficial de la UPM ↗️</a>
+                
+                <details class="info-extra">
+                    <summary>Datos Técnicos del Intercambio</summary>
+                    <div class="contenido-desplegable">
+                        <p><strong>Tipo de movilidad:</strong> Internacional<br>
+                        <strong>País:</strong> España<br>
+                        <strong>Ciudad:</strong> Madrid<br>
+                        <strong>Carrera compatible:</strong> Ingeniería en Tecnologías de Software<br>
+                        <strong>Duración:</strong> 12 meses<br>
+                        <strong>Promedio mínimo requerido:</strong> 85</p>
+                    </div>
+                </details>
+
+                <img src="España.jpg" alt="Madrid, España" class="img-empresa">
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- REQUISITO AF02: ARCHIVO XML PLANO          -->
+        <!-- ========================================== -->
+        <section id="codigo-xml" class="fondo-gris">
+            <div class="contenedor-central">
+                <h2>Documento XML Estructurado (AF02)</h2>
+                <p>A continuación se presenta el código XML plano con la información de los intercambios, cumpliendo con la estructura de 1 etiqueta raíz y 7 etiquetas de datos por universidad.</p>
+                
+                <!-- Caja con estilo de editor de código -->
+                <div class="caja-codigo">
+<pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!-- Etiqueta Raíz --&gt;
+&lt;intercambios_fime&gt;
+
+    &lt;!-- Universidad Nacional --&gt;
+    &lt;programa&gt;
+        &lt;tipo_movilidad&gt;Nacional&lt;/tipo_movilidad&gt;
+        &lt;universidad_destino&gt;Instituto Politécnico Nacional (IPN)&lt;/universidad_destino&gt;
+        &lt;pais&gt;México&lt;/pais&gt;
+        &lt;ciudad&gt;Ciudad de México&lt;/ciudad&gt;
+        &lt;carrera_compatible&gt;Ingeniería Mecatrónica&lt;/carrera_compatible&gt;
+        &lt;duracion_meses&gt;6&lt;/duracion_meses&gt;
+        &lt;promedio_minimo&gt;85&lt;/promedio_minimo&gt;
+    &lt;/programa&gt;
+
+    &lt;!-- Universidad Internacional --&gt;
+    &lt;programa&gt;
+        &lt;tipo_movilidad&gt;Internacional&lt;/tipo_movilidad&gt;
+        &lt;universidad_destino&gt;Universidad Politécnica de Madrid (UPM)&lt;/universidad_destino&gt;
+        &lt;pais&gt;España&lt;/pais&gt;
+        &lt;ciudad&gt;Madrid&lt;/ciudad&gt;
+        &lt;carrera_compatible&gt;Ingeniería en Tecnologías de Software&lt;/carrera_compatible&gt;
+        &lt;duracion_meses&gt;12&lt;/duracion_meses&gt;
+        &lt;promedio_minimo&gt;85&lt;/promedio_minimo&gt;
+    &lt;/programa&gt;
+
+&lt;/intercambios_fime&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========================================== -->
+        <!-- BOTÓN VOLVER AL INICIO                     -->
+        <!-- ========================================== -->
+        <div class="contenedor-volver">
+            <button id="btnVolverArriba">Volver al inicio ⬆️</button>
+        </div>
+        
+    </main>
+
+    <footer>
+        <p>Actividad Fundamental 02 - Desarrollo Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
